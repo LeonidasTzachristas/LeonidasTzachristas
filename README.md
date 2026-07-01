@@ -10,7 +10,7 @@ A lightweight NuGet package that adds configurable conditional execution to ASP.
 ➡️ GitHub: https://github.com/LeonidasTzachristas/SkippableFilters
 ➡️ NuGet: https://www.nuget.org/packages/SkippableFilters
 
-### URL Shortener
+### ✂️ URL Shortener
 A simple API for URL shortening
 <!--
 **LeonidasTzachristas/LeonidasTzachristas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
